@@ -1,0 +1,6 @@
+# Title-screen cursor. The title draws its own pointer and turns the game's
+# software cursor off only by clearing DAT_0044a628 bit 0x20, which the
+# original timer-thread draw checked. The native presenter composites on the
+# cursor-enabled flag instead, so after gameplay it kept drawing the last
+# in-game cursor (the busy animation) over the title.
+0x004236fc   # title setup -> disable software cursor first

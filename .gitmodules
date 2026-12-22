@@ -1,0 +1,3 @@
+[submodule "third_party/flatlift"]
+	path = third_party/flatlift
+	url = https://github.com/mitigd/flatlift

@@ -1,0 +1,27 @@
+# Native presenter replacing Fable's DirectDraw 1 presenter. All buffers,
+# palette, cursor compositing and presentation are owned here and submitted
+# directly to the shared Vulkan presenter; no DirectDraw surface is created.
+0x00402181   # presenter init -> allocate native framebuffers and activate presenter
+0x00402562   # presenter teardown
+0x00402676   # palette init
+0x00402727   # palette entries update
+0x00402830   # clear primary
+0x004028a9   # framebuffer subrect/full copy to primary
+0x00402950   # return native 320x200 video framebuffer
+0x00402981   # 320x200 video blit to primary
+0x00402a41   # dirty-rect list present
+0x00402be7   # load MOUSE.SPR cursor atlas + hotspots
+0x00402d65   # software cursor update/present
+0x00403017   # cursor update before dirty-rect present
+0x004032be   # restore primary cursor (overlay owns cursor)
+0x00403369   # restore cursor areas (overlay owns cursor)
+0x00403728   # present marker called by present paths
+0x00403747   # surface-lost handler -> native success
+0x00403a3a   # restore/clear surface helper -> native no-op
+0x00403acd   # set color key on cursor atlas -> native success
+0x00403b6e   # palette wrapper
+0x00403bc8   # clear wrapper
+0x00403c1b   # append dirty rect
+0x00403c9e   # present dirty rects and reset list
+0x00403d00   # full/subrect blit wrapper
+0x00403d42   # video blit wrapper

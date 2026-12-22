@@ -1,0 +1,8 @@
+# Native startup/platform replacements: remove Win32 registry, CD drive scan,
+# and MessageBox retry/error dialogs from Fable's startup path.
+0x0040120a   # registry Path check -> native executable presence check
+0x004014bf   # startup error MessageBox -> native stderr report
+0x00401536   # retry MessageBox -> non-blocking native report
+0x00406d91   # CD drive/volume scan -> native mounted-disc check
+0x0040135f   # fatal error MessageBox/pump -> native log + guest exit
+0x00401483   # generic MessageBox helper -> native stderr report

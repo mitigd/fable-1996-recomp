@@ -1,0 +1,22 @@
+# Native audio replacement for SOS9503 DIGI: Fable only uses this DIGI subset.
+# SOS9503.DLL is no longer lifted; these host exports stand in for it and are
+# implemented directly with SDL3 audio in audio.c.
+sosDIGIDetectInit stdcall:2
+sosDIGIDetectFindFirst stdcall:1
+sosDIGIDetectFindNext stdcall:1
+sosDIGIDetectUnInit stdcall:0
+sosDIGIInitSystem stdcall:2
+sosTIMERInitSystem stdcall:1
+sosDIGIInitDriver stdcall:2
+sosDIGISetActiveWindow stdcall:2
+sosDIGIAcquireDriver stdcall:1
+sosDIGIReleaseDriver stdcall:2
+sosDIGIUserService stdcall:1
+sosDIGIStartSample stdcall:3
+sosDIGIStopSample stdcall:2
+sosDIGIStopAllSamples stdcall:1
+sosDIGISampleDone stdcall:2
+sosDIGISetSampleVolume stdcall:3
+sosDIGIUnInitDriver stdcall:1
+sosDIGIUnInitSystem stdcall:0
+sosGetErrorString stdcall:1

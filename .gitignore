@@ -1,0 +1,17 @@
+# Build outputs (derived from the player's own game files; never distributed)
+/gen/
+/obj/
+/build/
+/fable_linux
+/fable
+/fable.exe
+*.log
+
+# Maintainer-only scripts; players and contributors use the launcher
+/build.sh
+/run.sh
+/run-debug.sh
+
+# Reverse-engineering data derived from FABLE.EXE (decompiled functions,
+# strings, databases).
+/RE/

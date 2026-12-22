@@ -1,0 +1,7 @@
+# Savegame script-IP fix. Fable saves each object's script IP as IP - block
+# (+0x36 - +0x3a), but objects running the built-in stub program in FABLE.EXE
+# (0x441c26) have an IP outside any block, so the saved value depends on the
+# heap address of the block. These wrappers store EXE-resident IPs tagged
+# and repair them on load.
+0x0041fc66   # build save block (IP records + checksum)
+0x0041ecb6   # restore save block (rebases IP records onto +0x3a)
