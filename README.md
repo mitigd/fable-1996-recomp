@@ -23,7 +23,7 @@ same port and the same launcher.
 - Fable (1996), English CD release, installed or copied to a folder, with the CD
   as a disc image (`FABLE_ENGLISH.cue` + `.bin`, or an ISO).
 - Linux x86_64 or Windows 10/11 x86_64, with a Vulkan-capable GPU.
-- A one-time build-tools download: about 1.9 GiB on Linux, 180 MiB on Windows.
+- A one-time build-tools download: about 50 MiB on Linux, 200 MiB on Windows.
   The tools are shared with other Flatlift ports.
 
 ## Getting started
