@@ -31,7 +31,9 @@ same port and the same launcher.
 1. Download the release for your system from Releases:
    `Fable-x86_64.AppImage` on Linux (mark it executable), or
    `Fable-windows-x86_64.zip` on Windows (extract it anywhere).
-2. Open the **Fable** launcher.
+2. Open the **Fable** launcher. On Windows, SmartScreen may say "Windows
+   protected your PC" because the launcher isn't code-signed: click
+   **More info → Run anyway**.
 3. **Setup:** choose your Fable folder. The disc image there is picked up
    automatically. Use **Add disc** to add it if it's somewhere else.
 4. Let the launcher download the pinned build tools when it asks.
